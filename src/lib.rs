@@ -18,6 +18,7 @@ mod tests {
         assert_eq!(result, 4);
     }
 
+    #[test]
     fn it_one_works(){
         assert_eq!(3, add_one(2));
     }
